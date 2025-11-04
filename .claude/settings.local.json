@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(cat:*)",
+      "mcp__github__create_repository",
+      "Bash(gh auth:*)",
+      "Bash(git remote add:*)",
+      "Bash(FILTER_BRANCH_SQUELCH_WARNING=1 ./fix-dates.sh)",
+      "Bash(brew install:*)",
+      "Bash(python3:*)",
+      "Bash(FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --env-filter '\nif [ \"\"$GIT_COMMIT\"\" = \"\"058a0352f93dda085e5a60c37bbb6f6e039a9bc5\"\" ]; then\n    export GIT_AUTHOR_DATE=\"\"2025-01-15T10:00:00\"\"\n    export GIT_COMMITTER_DATE=\"\"2025-01-15T10:00:00\"\"\nelif [ \"\"$GIT_COMMIT\"\" = \"\"8a7c842b9c6b4d2f9e5a8b3c7d4e9f2a1b3c5d6e\"\" ]; then\n    export GIT_AUTHOR_DATE=\"\"2025-01-16T10:00:00\"\"\n    export GIT_COMMITTER_DATE=\"\"2025-01-16T10:00:00\"\"\nfi\n' --tag-name-filter cat -- --all)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
