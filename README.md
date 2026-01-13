@@ -72,4 +72,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## ⚠️ Disclaimer
 
-This tool is for educational and authorized security testing purposes only. Always ensure you have proper authorization before scanning systems you don't own.
+
